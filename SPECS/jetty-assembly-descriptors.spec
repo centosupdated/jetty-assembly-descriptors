@@ -1,6 +1,6 @@
 Name:           jetty-assembly-descriptors
 Version:        1.0
-Release:        8%{?dist}
+Release:        9%{?dist}
 Summary:        Jetty assembly descriptors used for building
 
 Group:          Development/Libraries
@@ -37,6 +37,9 @@ cp -p %{SOURCE1} %{SOURCE2} .
 %doc LICENSE-2.0.txt epl-v10.html
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.0-9
+- Mass rebuild 2013-12-27
+
 * Tue Aug 27 2013 Michal Srb <msrb@redhat.com> - 1.0-8
 - Migrate away from mvn-rpmbuild (Resolves: #997521)
 
